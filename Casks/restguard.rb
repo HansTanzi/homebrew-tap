@@ -1,8 +1,8 @@
 cask "restguard" do
-  version "1.0.4"
+  version "1.0.5"
 
   on_macos do
-    sha256 "7129e4e49ec1b79b4a6480f7afce778f0802f7781beefadd19dedc152ccb8f8c"
+    sha256 "d99afefb43cb7dd8a5b19506d0cce085659315f5265595cdaa485778d5be4d9e"
 
     url "https://github.com/HansTanzi/RestGuard/releases/download/v#{version}/RestGuard_#{version}_universal.zip"
 
@@ -29,7 +29,7 @@ cask "restguard" do
   # 用 artifact 移动到固定路径而不是 binary 符号链接：开机自启记录的是解析后的可执行文件路径，
   # 指向 Caskroom 里带版本号的目录的话，升级后自启会失效
   on_linux do
-    sha256 "68531d68f58949ff2978e93c61e58ed926ec44e26620c5125989407733414ed6"
+    sha256 "d9593a4124367697905db0e6008615e82afaf461c7b78dd3d77952c6063a7e61"
 
     url "https://github.com/HansTanzi/RestGuard/releases/download/v#{version}/RestGuard_#{version}_x86_64.pkg.tar.zst"
 
